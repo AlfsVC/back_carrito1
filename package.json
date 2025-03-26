@@ -4,9 +4,11 @@
   "description": "RestAPI, with connection to Mysql using the ORM Sequelize, with jwt authentication.",
   "main": "index.js",
   "scripts": {
+  "build": "npx webpack --config webpack.config.js",
   "start": "node index.js",
   "dev": "npx nodemon index.js"
 }
+
 ,
   "keywords": [],
   "author": "alfonzn",
