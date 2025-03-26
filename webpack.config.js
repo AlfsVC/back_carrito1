@@ -2,19 +2,18 @@ const path = require('path');
 
 module.exports = {
 	mode: 'production',
-	entry: './index.js', // Entry point of your application
-	target: 'node', // Indicate that the target environment is Node.js
+	entry: './src/app.js', // Cambiar a app.js si es tu archivo principal
+	target: 'node', // Indicar que el entorno de destino es Node.js
 	output: {
-		path: path.resolve(__dirname, 'dist'), // Output folder for generated files
-		filename: 'bundle.js', // Output file name
+		path: path.resolve(__dirname, 'dist'), // Carpeta de salida para los archivos generados
+		filename: 'bundle.js', // Nombre del archivo de salida
 	},
 	module: {
 		rules: [
 			{
-				test: /\.js$/, // Apply the transformation to JavaScript files
+				test: /\.js$/, // Aplica la transformación a los archivos JavaScript
 				exclude: /node_modules/
 			}
 		]
 	}
 };
-
