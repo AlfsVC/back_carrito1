@@ -2,7 +2,7 @@ const path = require('path');
 
 module.exports = {
 	mode: 'production',
-	entry: './app.js', // Entry point of your application
+	entry: './index.js', // Entry point of your application
 	target: 'node', // Indicate that the target environment is Node.js
 	output: {
 		path: path.resolve(__dirname, 'dist'), // Output folder for generated files
