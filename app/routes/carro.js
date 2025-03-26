@@ -1,6 +1,6 @@
 const router = require('express').Router();
 const authMiddleware = require('../http/middleware/authMiddleware');
-const { Store, Update } = require('../http/validator/Carro');
+const { Store, Update } = require('../http/validator/carro');
 const Carro = require('../http/controller/carroController');
 
 router.route('/')

@@ -2,7 +2,7 @@ const { Sequelize } = require('sequelize');
 const Usuario = require('./usuario');
 
 const Marca = require('./marca');
-const Modelo = require('./Modelo');
+const Modelo = require('./modelo');
 const Carro = require('./carro');
 const CarritoCompra = require('./carritoCompra');
 const DetalleCompra = require('./detalleCompra');

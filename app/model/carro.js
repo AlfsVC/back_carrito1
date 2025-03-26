@@ -1,6 +1,6 @@
 const { Model, DataTypes } = require('sequelize');
 const Marca = require('../model/marca');
-const Modelo = require('./Modelo');
+const Modelo = require('../model/modelo');
 
 class Carro extends Model {
     static initialize(sequelize) {

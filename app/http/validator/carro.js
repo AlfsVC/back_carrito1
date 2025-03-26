@@ -1,5 +1,5 @@
 const { body } = require('express-validator');
-const { Carro, Marca, Modelo } =  require('../../model');
+const { Marca, Modelo } =  require('../../model');
 
 exports.Store = [
     body('id_marca')

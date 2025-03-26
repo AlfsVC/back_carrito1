@@ -1,6 +1,6 @@
 const router = require('express').Router();
 const authMiddleware = require('../http/middleware/authMiddleware');
-const { Store, Update } = require('../http/validator/CarritoCompra');
+const { Store, Update } = require('../http/validator/carritoCompra');
 const CarritoCompra = require('../http/controller/carritoCompraController');
 
 // Listar todos los carritos de compra
